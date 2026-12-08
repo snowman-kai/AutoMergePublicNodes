@@ -14,28 +14,79 @@ proxies:
   port: 8388
   server: 211.233.33.228
   type: ss
-- auth: N9kW-AdFjlHU9gmKKqGa0bxN
-  name: 韩国2|@ripaojiedian
-  password: N9kW-AdFjlHU9gmKKqGa0bxN
-  port: 443
-  server: se1.kr.fastline0927.com
-  skip-cert-verify: true
-  sni: se1.kr.fastline0927.com
-  tls: false
-  type: hysteria2
-  udp: true
-- name: 🇰🇷KR_1|1.3MB/s
-  port: 3128
-  server: 43.155.198.53
-  skip-cert-verify: true
-  type: http
-- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  fingerprint: 896186feb20cb7403187a45ff3bd5ddc8bfbdd419d779d55d786189d36731a69
+- cipher: chacha20-ietf-poly1305
+  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  password: '!!str 12242'
+  port: 10099
+  server: 115.161.136.145
+  type: ss
+- client-fingerprint: chrome
   name: '🇰🇷 韩国 | KOR #1'
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  network: ws
   port: 443
-  server: 43.201.35.76
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
+  server: 141.164.34.193
+  servername: 6t.us.ci
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
+  ws-opts:
+    headers:
+      Host: 6t.us.ci
+    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
+- client-fingerprint: chrome
+  name: '🇰🇷 韩国 | KOR #2'
+  network: ws
+  port: 8443
+  server: 152.70.237.30
+  servername: 6t.us.ci
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
+  ws-opts:
+    headers:
+      Host: 6t.us.ci
+    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
+- client-fingerprint: chrome
+  name: '🇰🇷 韩国 | KOR #3'
+  network: ws
+  port: 443
+  server: 140.245.65.122
+  servername: 8t.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
+  ws-opts:
+    headers:
+      Host: 8t.de5.net
+    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
+- client-fingerprint: chrome
+  name: '🇰🇷 韩国 | KOR #4'
+  network: ws
+  port: 443
+  server: 64.176.230.50
+  servername: 8t.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
+  ws-opts:
+    headers:
+      Host: 8t.de5.net
+    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
+- client-fingerprint: chrome
+  name: '🇰🇷 韩国 | KOR #5'
+  network: ws
+  port: 443
+  server: 193.122.119.241
+  servername: 8t.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
+  ws-opts:
+    headers:
+      Host: 8t.de5.net
+    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
