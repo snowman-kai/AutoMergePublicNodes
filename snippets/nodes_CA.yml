@@ -1,12 +1,12 @@
 proxies:
 - cipher: aes-256-gcm
-  name: '🇨🇦 加拿大 | CAN #4'
+  name: 🇨🇦[www.v2nodes.com] ss-CA-1626...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.216
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇦 加拿大 | CAN #5'
+  name: 🇨🇦[www.v2nodes.com] ss-CA-1625...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.36
@@ -29,12 +29,21 @@ proxies:
   port: 445
   server: 51.222.12.127
   type: ss
-- alterId: '0'
+- alterId: 0
   cipher: auto
-  name: 🇨🇦CA_2|1.2MB/s
-  network: tcp
+  name: 🇨🇦CA_1|1.3MB/s
   port: 11371
-  server: 178.93.212.204
+  server: 178.93.212.51
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦CA_2|2.4MB/s
+  network: raw
+  port: 11371
+  server: 178.93.212.24
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -44,111 +53,37 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇨🇦CA_3|1.1MB/s
+  name: 🇨🇦 加拿大 | CAN
   port: 1270
-  server: 178.93.212.233
+  server: 178.93.212.116
   servername: xmfhlpy.com
   skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦CA_4|3.7MB/s
-  port: 1270
-  server: 178.93.212.134
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦CA_5|1.2MB/s
-  port: 1270
-  server: 178.93.212.98
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦CA_6|1.4MB/s
-  port: 11371
-  server: 178.93.212.78
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦CA_7|1.3MB/s
-  port: 11371
-  server: 178.93.212.123
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦CA_8|1.7MB/s
-  port: 11371
-  server: 178.93.212.51
-  skip-cert-verify: true
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  delay: 1833
-  name: 🇨🇦CA_9|2.3MB/s
-  network: raw
-  port: 11371
-  server: 178.93.212.132
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  delay: 1209
-  name: 🇨🇦CA_10|3.8MB/s
-  network: raw
-  port: 11371
-  server: 178.93.212.96
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
 - cipher: aes-256-gcm
-  name: '🇨🇦 加拿大 | CAN #1'
+  name: '🇨🇦 加拿大 | CAN #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.93.212.117
+  server: 178.93.212.72
   type: ss
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇨🇦 加拿大 | CAN 2
+  name: 🇨🇦 加拿大 | CAN 4
+  port: 1270
+  server: 178.93.212.62
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 加拿大 | CAN 5
   port: 11371
-  server: 178.93.212.159
+  server: 178.93.212.231
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -156,10 +91,92 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇨🇦 加拿大 | CAN #2'
+  name: 🇨🇦 加拿大 | CAN 6
+  port: 11371
+  server: 178.93.212.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 加拿大 | CAN 7
+  port: 1270
+  server: 178.93.212.134
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '🇨🇦 加拿大 | CAN #8'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.99
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 加拿大 | CAN 9
+  port: 11371
+  server: 178.93.212.132
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇨🇦 加拿大 | CAN #1'
+  network: tcp
+  port: 1270
+  server: 178.93.212.116
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇨🇦 加拿大 | CAN #4'
+  network: tcp
+  port: 1270
+  server: 178.93.212.62
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇨🇦 加拿大 | CAN #5'
   network: tcp
   port: 11371
-  server: 178.93.212.159
+  server: 178.93.212.231
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇨🇦 加拿大 | CAN #6'
+  network: tcp
+  port: 11371
+  server: 178.93.212.6
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇨🇦 加拿大 | CAN #7'
+  network: tcp
+  port: 1270
+  server: 178.93.212.134
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇨🇦 加拿大 | CAN #9'
+  network: tcp
+  port: 11371
+  server: 178.93.212.132
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
